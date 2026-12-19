@@ -1,0 +1,546 @@
+[
+  {
+    "key": "mbti_01",
+    "position": 1,
+    "dimension": "JP",
+    "text": "برای پیگیری کارها معمولاً چه روشی را ترجیح می‌دهید؟",
+    "left_trait": "تهیه فهرست و چک‌لیست",
+    "right_trait": "اتکا به حافظه",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "تهیه فهرست و چک‌لیست",
+      "right_trait": "اتکا به حافظه"
+    }
+  },
+  {
+    "key": "mbti_02",
+    "position": 2,
+    "dimension": "TF",
+    "text": "در تصمیم‌های دشوار بیشتر به چه چیزی تکیه می‌کنید؟",
+    "left_trait": "توجه به احساس و اثر تصمیم بر افراد",
+    "right_trait": "تحلیل منطقی و معیارهای عینی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "توجه به احساس و اثر تصمیم بر افراد",
+      "right_trait": "تحلیل منطقی و معیارهای عینی"
+    }
+  },
+  {
+    "key": "mbti_03",
+    "position": 3,
+    "dimension": "EI",
+    "text": "پس از گذراندن زمان طولانی در تنهایی چه احساسی دارید؟",
+    "left_trait": "دلتنگ تعامل با دیگران می‌شوم",
+    "right_trait": "از خلوت و تنهایی انرژی می‌گیرم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "دلتنگ تعامل با دیگران می‌شوم",
+      "right_trait": "از خلوت و تنهایی انرژی می‌گیرم"
+    }
+  },
+  {
+    "key": "mbti_04",
+    "position": 4,
+    "dimension": "SN",
+    "text": "در مواجهه با وضعیت موجود بیشتر چه رویکردی دارید؟",
+    "left_trait": "پذیرفتن واقعیت‌های فعلی",
+    "right_trait": "جست‌وجوی امکان‌ها و تغییرات آینده",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "پذیرفتن واقعیت‌های فعلی",
+      "right_trait": "جست‌وجوی امکان‌ها و تغییرات آینده"
+    }
+  },
+  {
+    "key": "mbti_05",
+    "position": 5,
+    "dimension": "JP",
+    "text": "فضای کار یا زندگی‌تان معمولاً چگونه است؟",
+    "left_trait": "منظم و دسته‌بندی‌شده",
+    "right_trait": "آزاد و خودجوش",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "منظم و دسته‌بندی‌شده",
+      "right_trait": "آزاد و خودجوش"
+    }
+  },
+  {
+    "key": "mbti_06",
+    "position": 6,
+    "dimension": "TF",
+    "text": "وقتی از شما انتقاد می‌شود معمولاً چه واکنشی دارید؟",
+    "left_trait": "بیشتر از جنبه عاطفی متأثر می‌شوم",
+    "right_trait": "ابتدا محتوای منطقی انتقاد را بررسی می‌کنم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "بیشتر از جنبه عاطفی متأثر می‌شوم",
+      "right_trait": "ابتدا محتوای منطقی انتقاد را بررسی می‌کنم"
+    }
+  },
+  {
+    "key": "mbti_07",
+    "position": 7,
+    "dimension": "EI",
+    "text": "در جمع‌های دوستانه معمولاً چه نقشی دارید؟",
+    "left_trait": "فعالانه وارد گفت‌وگو می‌شوم",
+    "right_trait": "بیشتر شنونده و مشاهده‌گرم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "فعالانه وارد گفت‌وگو می‌شوم",
+      "right_trait": "بیشتر شنونده و مشاهده‌گرم"
+    }
+  },
+  {
+    "key": "mbti_08",
+    "position": 8,
+    "dimension": "SN",
+    "text": "هنگام یادگیری موضوعی تازه چه چیزی برایتان جذاب‌تر است؟",
+    "left_trait": "مثال‌های واقعی و جزئیات کاربردی",
+    "right_trait": "ایده‌های کلی و ارتباط میان مفاهیم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "مثال‌های واقعی و جزئیات کاربردی",
+      "right_trait": "ایده‌های کلی و ارتباط میان مفاهیم"
+    }
+  },
+  {
+    "key": "mbti_09",
+    "position": 9,
+    "dimension": "JP",
+    "text": "برنامه‌ریزی برای کارها را معمولاً چه زمانی انجام می‌دهید؟",
+    "left_trait": "از مدت‌ها قبل",
+    "right_trait": "در لحظات نزدیک به انجام کار",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "از مدت‌ها قبل",
+      "right_trait": "در لحظات نزدیک به انجام کار"
+    }
+  },
+  {
+    "key": "mbti_10",
+    "position": 10,
+    "dimension": "TF",
+    "text": "در ارزیابی یک عملکرد، کدام معیار برایتان پررنگ‌تر است؟",
+    "left_trait": "تأثیر انسانی و انصاف",
+    "right_trait": "کارآمدی و منطق تصمیم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "تأثیر انسانی و انصاف",
+      "right_trait": "کارآمدی و منطق تصمیم"
+    }
+  },
+  {
+    "key": "mbti_11",
+    "position": 11,
+    "dimension": "EI",
+    "text": "وقتی مسئله‌ای دارید، ترجیح می‌دهید چگونه آن را حل کنید؟",
+    "left_trait": "با گفت‌وگو و مطرح‌کردن موضوع",
+    "right_trait": "با فکرکردن مستقل و در خلوت",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "با گفت‌وگو و مطرح‌کردن موضوع",
+      "right_trait": "با فکرکردن مستقل و در خلوت"
+    }
+  },
+  {
+    "key": "mbti_12",
+    "position": 12,
+    "dimension": "SN",
+    "text": "در توضیح یک موضوع معمولاً از کجا شروع می‌کنید؟",
+    "left_trait": "واقعیت‌ها و اطلاعات مشخص",
+    "right_trait": "تصویر کلی و برداشت مفهومی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "واقعیت‌ها و اطلاعات مشخص",
+      "right_trait": "تصویر کلی و برداشت مفهومی"
+    }
+  },
+  {
+    "key": "mbti_13",
+    "position": 13,
+    "dimension": "JP",
+    "text": "وقتی موعد انجام کاری مشخص است، معمولاً چه می‌کنید؟",
+    "left_trait": "کار را زودتر و طبق برنامه تمام می‌کنم",
+    "right_trait": "انعطاف‌پذیر پیش می‌روم و گاهی تا لحظه آخر صبر می‌کنم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "کار را زودتر و طبق برنامه تمام می‌کنم",
+      "right_trait": "انعطاف‌پذیر پیش می‌روم و گاهی تا لحظه آخر صبر می‌کنم"
+    }
+  },
+  {
+    "key": "mbti_14",
+    "position": 14,
+    "dimension": "TF",
+    "text": "در رابطه با دیگران بیشتر به دنبال چه هستید؟",
+    "left_trait": "محبت و صمیمیت",
+    "right_trait": "احترام و شایستگی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "محبت و صمیمیت",
+      "right_trait": "احترام و شایستگی"
+    }
+  },
+  {
+    "key": "mbti_15",
+    "position": 15,
+    "dimension": "EI",
+    "text": "حضور در مهمانی‌ها و جمع‌های بزرگ معمولاً چه اثری بر شما دارد؟",
+    "left_trait": "سرحال و پرانرژی می‌شوم",
+    "right_trait": "پس از مدتی خسته می‌شوم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "سرحال و پرانرژی می‌شوم",
+      "right_trait": "پس از مدتی خسته می‌شوم"
+    }
+  },
+  {
+    "key": "mbti_16",
+    "position": 16,
+    "dimension": "SN",
+    "text": "هنگام مطالعه یا تماشای یک اثر، بیشتر به چه چیزی توجه می‌کنید؟",
+    "left_trait": "جزئیات و آنچه آشکارا بیان شده",
+    "right_trait": "معناهای پنهان و برداشت‌های احتمالی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "جزئیات و آنچه آشکارا بیان شده",
+      "right_trait": "معناهای پنهان و برداشت‌های احتمالی"
+    }
+  },
+  {
+    "key": "mbti_17",
+    "position": 17,
+    "dimension": "JP",
+    "text": "هنگام انتخاب میان چند گزینه معمولاً چه می‌کنید؟",
+    "left_trait": "تصمیم می‌گیرم و به آن متعهد می‌مانم",
+    "right_trait": "گزینه‌ها را تا حد امکان باز نگه می‌دارم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "تصمیم می‌گیرم و به آن متعهد می‌مانم",
+      "right_trait": "گزینه‌ها را تا حد امکان باز نگه می‌دارم"
+    }
+  },
+  {
+    "key": "mbti_18",
+    "position": 18,
+    "dimension": "TF",
+    "text": "در اختلاف‌نظرها بیشتر چه چیزی برایتان اهمیت دارد؟",
+    "left_trait": "درک احساسات و شرایط افراد",
+    "right_trait": "رسیدن به نتیجه‌ای منصفانه و منطقی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "درک احساسات و شرایط افراد",
+      "right_trait": "رسیدن به نتیجه‌ای منصفانه و منطقی"
+    }
+  },
+  {
+    "key": "mbti_19",
+    "position": 19,
+    "dimension": "EI",
+    "text": "در مکالمه‌های گروهی معمولاً چه سهمی دارید؟",
+    "left_trait": "بیشتر صحبت می‌کنم",
+    "right_trait": "بیشتر گوش می‌دهم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "بیشتر صحبت می‌کنم",
+      "right_trait": "بیشتر گوش می‌دهم"
+    }
+  },
+  {
+    "key": "mbti_20",
+    "position": 20,
+    "dimension": "SN",
+    "text": "در انجام یک کار تازه ترجیح می‌دهید چگونه پیش بروید؟",
+    "left_trait": "با روش‌های امتحان‌شده و گام‌های روشن",
+    "right_trait": "با تجربه‌کردن راه‌های جدید و ایده‌پردازی",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "با روش‌های امتحان‌شده و گام‌های روشن",
+      "right_trait": "با تجربه‌کردن راه‌های جدید و ایده‌پردازی"
+    }
+  },
+  {
+    "key": "mbti_21",
+    "position": 21,
+    "dimension": "JP",
+    "text": "وقتی کاری به شما سپرده می‌شود، معمولاً چه زمانی آن را انجام می‌دهید؟",
+    "left_trait": "در اولین فرصت ممکن",
+    "right_trait": "وقتی زمان و شرایط مناسب فراهم شود",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "در اولین فرصت ممکن",
+      "right_trait": "وقتی زمان و شرایط مناسب فراهم شود"
+    }
+  },
+  {
+    "key": "mbti_22",
+    "position": 22,
+    "dimension": "TF",
+    "text": "در تصمیم‌گیری نهایی بیشتر از کدام پیروی می‌کنید؟",
+    "left_trait": "دل و ارزش‌های شخصی",
+    "right_trait": "منطق و تحلیل",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "دل و ارزش‌های شخصی",
+      "right_trait": "منطق و تحلیل"
+    }
+  },
+  {
+    "key": "mbti_23",
+    "position": 23,
+    "dimension": "EI",
+    "text": "آخر هفته ایده‌آل شما بیشتر چگونه می‌گذرد؟",
+    "left_trait": "بیرون‌رفتن و دیدار با دیگران",
+    "right_trait": "ماندن در خانه یا فعالیت‌های خلوت",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "بیرون‌رفتن و دیدار با دیگران",
+      "right_trait": "ماندن در خانه یا فعالیت‌های خلوت"
+    }
+  },
+  {
+    "key": "mbti_24",
+    "position": 24,
+    "dimension": "SN",
+    "text": "هنگام توضیح یک مسئله، کدام نوع اطلاعات را ترجیح می‌دهید؟",
+    "left_trait": "چه اتفاقی افتاده و جزئیات آن چیست؟",
+    "right_trait": "چرا رخ داده و چه معنایی دارد؟",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "چه اتفاقی افتاده و جزئیات آن چیست؟",
+      "right_trait": "چرا رخ داده و چه معنایی دارد؟"
+    }
+  },
+  {
+    "key": "mbti_25",
+    "position": 25,
+    "dimension": "JP",
+    "text": "در موقعیت‌های تازه معمولاً چه رویکردی دارید؟",
+    "left_trait": "از قبل آماده می‌شوم",
+    "right_trait": "در لحظه تصمیم می‌گیرم و بداهه عمل می‌کنم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "از قبل آماده می‌شوم",
+      "right_trait": "در لحظه تصمیم می‌گیرم و بداهه عمل می‌کنم"
+    }
+  },
+  {
+    "key": "mbti_26",
+    "position": 26,
+    "dimension": "TF",
+    "text": "در قضاوت اخلاقی بیشتر بر چه چیزی تأکید دارید؟",
+    "left_trait": "همدلی و توجه به شرایط افراد",
+    "right_trait": "عدالت و اجرای یکسان اصول",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "همدلی و توجه به شرایط افراد",
+      "right_trait": "عدالت و اجرای یکسان اصول"
+    }
+  },
+  {
+    "key": "mbti_27",
+    "position": 27,
+    "dimension": "EI",
+    "text": "وقتی در جمعی ناآشنا قرار می‌گیرید، معمولاً چه می‌کنید؟",
+    "left_trait": "به‌راحتی سر صحبت را باز می‌کنم",
+    "right_trait": "ابتدا محیط را می‌سنجم و بعد وارد تعامل می‌شوم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "به‌راحتی سر صحبت را باز می‌کنم",
+      "right_trait": "ابتدا محیط را می‌سنجم و بعد وارد تعامل می‌شوم"
+    }
+  },
+  {
+    "key": "mbti_28",
+    "position": 28,
+    "dimension": "SN",
+    "text": "در یادگیری مهارت، کدام مسیر برایتان طبیعی‌تر است؟",
+    "left_trait": "تمرین مرحله‌به‌مرحله و تجربه مستقیم",
+    "right_trait": "فهم الگوها و اصول پشت موضوع",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "تمرین مرحله‌به‌مرحله و تجربه مستقیم",
+      "right_trait": "فهم الگوها و اصول پشت موضوع"
+    }
+  },
+  {
+    "key": "mbti_29",
+    "position": 29,
+    "dimension": "JP",
+    "text": "وقتی چند کار هم‌زمان دارید، چگونه عمل می‌کنید؟",
+    "left_trait": "اولویت‌ها را مشخص و طبق برنامه اجرا می‌کنم",
+    "right_trait": "با توجه به شرایط، میان کارها جابه‌جا می‌شوم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "J",
+      "right_letter": "P",
+      "left_trait": "اولویت‌ها را مشخص و طبق برنامه اجرا می‌کنم",
+      "right_trait": "با توجه به شرایط، میان کارها جابه‌جا می‌شوم"
+    }
+  },
+  {
+    "key": "mbti_30",
+    "position": 30,
+    "dimension": "TF",
+    "text": "در برخورد با احساسات خود معمولاً چه رویکردی دارید؟",
+    "left_trait": "احساسات را مهم می‌دانم و به آن‌ها توجه می‌کنم",
+    "right_trait": "ترجیح می‌دهم فاصله بگیرم و مسئله را تحلیلی ببینم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "F",
+      "right_letter": "T",
+      "left_trait": "احساسات را مهم می‌دانم و به آن‌ها توجه می‌کنم",
+      "right_trait": "ترجیح می‌دهم فاصله بگیرم و مسئله را تحلیلی ببینم"
+    }
+  },
+  {
+    "key": "mbti_31",
+    "position": 31,
+    "dimension": "EI",
+    "text": "وقتی ایده‌ای به ذهنتان می‌رسد، معمولاً چه می‌کنید؟",
+    "left_trait": "با دیگران مطرح می‌کنم و از گفت‌وگو کمک می‌گیرم",
+    "right_trait": "ابتدا به‌تنهایی روی آن فکر می‌کنم",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "E",
+      "right_letter": "I",
+      "left_trait": "با دیگران مطرح می‌کنم و از گفت‌وگو کمک می‌گیرم",
+      "right_trait": "ابتدا به‌تنهایی روی آن فکر می‌کنم"
+    }
+  },
+  {
+    "key": "mbti_32",
+    "position": 32,
+    "dimension": "SN",
+    "text": "در فهم یک موضوع پیچیده، بیشتر به کدام گرایش دارید؟",
+    "left_trait": "واقعیت‌های قابل مشاهده و شواهد مشخص",
+    "right_trait": "ارتباطات کلی و احتمال‌های آینده",
+    "question_type": "bipolar",
+    "min_score": 1,
+    "max_score": 5,
+    "scoring_key": {
+      "left_letter": "S",
+      "right_letter": "N",
+      "left_trait": "واقعیت‌های قابل مشاهده و شواهد مشخص",
+      "right_trait": "ارتباطات کلی و احتمال‌های آینده"
+    }
+  }
+]

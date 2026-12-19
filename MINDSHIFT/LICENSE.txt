@@ -1,0 +1,7 @@
+MINDSHIFT application source code (excluding third-party material and separately attributed assessment item content) is provided under the MIT License.
+
+The SSEIT translated questionnaire content is attributed to Lakshmi & Lyngdoh (2024), Cureus 16(6):e62716, and is reproduced/adapted under the article's CC BY 4.0 terms. Attribution is provided in SOURCES.md.
+
+The MBTI-inspired Persian questionnaire is an independently worded working adaptation inspired by the OEJTS four-axis structure and scoring convention. It is not an official or validated Persian OEJTS translation. The upstream OEJTS item content and adaptations are separately identified by OpenJung as CC BY-NC-SA 4.0; see SOURCES.md.
+
+The cognitive reasoning questions and local SVG illustration are original to this project.

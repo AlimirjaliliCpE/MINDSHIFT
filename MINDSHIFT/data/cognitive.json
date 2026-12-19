@@ -1,0 +1,342 @@
+[
+  {
+    "key": "verbal_01",
+    "position": 1,
+    "dimension": "verbal_reasoning",
+    "text": "واژه «پزشک» با «بیمار» همان نسبتی را دارد که «معلم» با کدام واژه دارد؟",
+    "question_type": "cognitive",
+    "options": [
+      "دانش‌آموز",
+      "کتاب",
+      "مدرسه",
+      "مدیر"
+    ],
+    "scoring_key": {
+      "correct_answer": "دانش‌آموز"
+    },
+    "image_url": null
+  },
+  {
+    "key": "verbal_02",
+    "position": 2,
+    "dimension": "verbal_reasoning",
+    "text": "کدام واژه از نظر معنا با بقیه متفاوت است؟",
+    "question_type": "cognitive",
+    "options": [
+      "شادمان",
+      "خوشحال",
+      "خرسند",
+      "اندوهگین"
+    ],
+    "scoring_key": {
+      "correct_answer": "اندوهگین"
+    },
+    "image_url": null
+  },
+  {
+    "key": "verbal_03",
+    "position": 3,
+    "dimension": "verbal_reasoning",
+    "text": "اگر همه پژوهشگران کنجکاو باشند و سارا پژوهشگر باشد، کدام نتیجه قطعی است؟",
+    "question_type": "cognitive",
+    "options": [
+      "سارا کنجکاو است",
+      "همه کنجکاوان پژوهشگرند",
+      "سارا استاد است",
+      "هیچ نتیجه‌ای نمی‌توان گرفت"
+    ],
+    "scoring_key": {
+      "correct_answer": "سارا کنجکاو است"
+    },
+    "image_url": null
+  },
+  {
+    "key": "verbal_04",
+    "position": 4,
+    "dimension": "verbal_reasoning",
+    "text": "متضاد دقیق‌تر «موقت» کدام است؟",
+    "question_type": "cognitive",
+    "options": [
+      "گذرا",
+      "پایدار",
+      "کوتاه",
+      "ناگهانی"
+    ],
+    "scoring_key": {
+      "correct_answer": "پایدار"
+    },
+    "image_url": null
+  },
+  {
+    "key": "verbal_05",
+    "position": 5,
+    "dimension": "verbal_reasoning",
+    "text": "کتابخانه به کتاب همان نسبتی را دارد که گالری به چه چیزی دارد؟",
+    "question_type": "cognitive",
+    "options": [
+      "تابلو",
+      "موسیقی",
+      "ورزش",
+      "ابزار"
+    ],
+    "scoring_key": {
+      "correct_answer": "تابلو"
+    },
+    "image_url": null
+  },
+  {
+    "key": "numeric_01",
+    "position": 6,
+    "dimension": "numerical_reasoning",
+    "text": "عدد بعدی چیست؟ ۳، ۶، ۱۲، ۲۴، ...",
+    "question_type": "cognitive",
+    "options": [
+      "۳۰",
+      "۳۶",
+      "۴۸",
+      "۵۴"
+    ],
+    "scoring_key": {
+      "correct_answer": "۴۸"
+    },
+    "image_url": null
+  },
+  {
+    "key": "numeric_02",
+    "position": 7,
+    "dimension": "numerical_reasoning",
+    "text": "عدد بعدی چیست؟ ۲، ۵، ۱۰، ۱۷، ۲۶، ...",
+    "question_type": "cognitive",
+    "options": [
+      "۳۵",
+      "۳۷",
+      "۳۹",
+      "۴۱"
+    ],
+    "scoring_key": {
+      "correct_answer": "۳۷"
+    },
+    "image_url": null
+  },
+  {
+    "key": "numeric_03",
+    "position": 8,
+    "dimension": "numerical_reasoning",
+    "text": "اگر ۵ دستگاه در ۵ دقیقه ۵ قطعه بسازند، ۲۰ دستگاه در ۵ دقیقه چند قطعه می‌سازند؟",
+    "question_type": "cognitive",
+    "options": [
+      "۵",
+      "۱۰",
+      "۲۰",
+      "۱۰۰"
+    ],
+    "scoring_key": {
+      "correct_answer": "۲۰"
+    },
+    "image_url": null
+  },
+  {
+    "key": "numeric_04",
+    "position": 9,
+    "dimension": "numerical_reasoning",
+    "text": "عدد گمشده را بیابید: ۴، ۹، ۱۶، ۲۵، ...",
+    "question_type": "cognitive",
+    "options": [
+      "۳۰",
+      "۳۴",
+      "۳۶",
+      "۴۹"
+    ],
+    "scoring_key": {
+      "correct_answer": "۳۶"
+    },
+    "image_url": null
+  },
+  {
+    "key": "numeric_05",
+    "position": 10,
+    "dimension": "numerical_reasoning",
+    "text": "قیمت کالایی ۲۰۰ واحد است. با تخفیف ۱۵ درصدی قیمت نهایی چقدر می‌شود؟",
+    "question_type": "cognitive",
+    "options": [
+      "۱۵۰",
+      "۱۶۰",
+      "۱۷۰",
+      "۱۸۵"
+    ],
+    "scoring_key": {
+      "correct_answer": "۱۷۰"
+    },
+    "image_url": null
+  },
+  {
+    "key": "matrix_01",
+    "position": 11,
+    "dimension": "matrix_reasoning",
+    "text": "الگوی زیر را کامل کنید: ▲ ■ ▲ ■ ▲ ؟",
+    "question_type": "cognitive",
+    "options": [
+      "▲",
+      "■",
+      "●",
+      "◆"
+    ],
+    "scoring_key": {
+      "correct_answer": "■"
+    },
+    "image_url": null
+  },
+  {
+    "key": "matrix_02",
+    "position": 12,
+    "dimension": "matrix_reasoning",
+    "text": "در هر ردیف تعداد نقطه‌ها یک واحد زیاد می‌شود. ردیف سوم چند نقطه دارد؟  • / •• / ؟",
+    "question_type": "cognitive",
+    "options": [
+      "••",
+      "•••",
+      "••••",
+      "•••••"
+    ],
+    "scoring_key": {
+      "correct_answer": "•••"
+    },
+    "image_url": null
+  },
+  {
+    "key": "matrix_03",
+    "position": 13,
+    "dimension": "matrix_reasoning",
+    "text": "الگو را کامل کنید: ○، ◐، ●، ○، ◐، ؟",
+    "question_type": "cognitive",
+    "options": [
+      "○",
+      "◐",
+      "●",
+      "□"
+    ],
+    "scoring_key": {
+      "correct_answer": "●"
+    },
+    "image_url": null
+  },
+  {
+    "key": "matrix_04",
+    "position": 14,
+    "dimension": "matrix_reasoning",
+    "text": "در جدول، هر خانه حاصل جمع شماره سطر و ستون است. مقدار خانه سطر ۳ ستون ۲ چیست؟",
+    "question_type": "cognitive",
+    "options": [
+      "۴",
+      "۵",
+      "۶",
+      "۷"
+    ],
+    "scoring_key": {
+      "correct_answer": "۵"
+    },
+    "image_url": null
+  },
+  {
+    "key": "matrix_05",
+    "position": 15,
+    "dimension": "matrix_reasoning",
+    "text": "دنباله شکل‌ها هر بار ۹۰ درجه ساعت‌گرد می‌چرخد: ↑، →، ↓، ؟",
+    "question_type": "cognitive",
+    "options": [
+      "↑",
+      "→",
+      "↓",
+      "←"
+    ],
+    "scoring_key": {
+      "correct_answer": "←"
+    },
+    "image_url": null
+  },
+  {
+    "key": "spatial_01",
+    "position": 16,
+    "dimension": "spatial_rotation",
+    "text": "روی یک مکعب، وجه جلو C و وجه راست E است. مکعب را از بالا که نگاه می‌کنید ۹۰ درجه ساعت‌گرد می‌چرخانید. وجه E اکنون در کدام سمت قرار می‌گیرد؟",
+    "question_type": "cognitive",
+    "options": [
+      "جلو",
+      "عقب",
+      "چپ",
+      "بالا"
+    ],
+    "scoring_key": {
+      "correct_answer": "جلو"
+    },
+    "image_url": "/static/images/iq/cube.svg"
+  },
+  {
+    "key": "spatial_02",
+    "position": 17,
+    "dimension": "spatial_rotation",
+    "text": "در همان مکعب، وجه جلو C و وجه پشت D است. با چرخش ۱۸۰ درجه حول محور عمودی، وجه C به کدام سمت می‌رود؟",
+    "question_type": "cognitive",
+    "options": [
+      "راست",
+      "چپ",
+      "پشت",
+      "بالا"
+    ],
+    "scoring_key": {
+      "correct_answer": "پشت"
+    },
+    "image_url": "/static/images/iq/cube.svg"
+  },
+  {
+    "key": "spatial_03",
+    "position": 18,
+    "dimension": "spatial_rotation",
+    "text": "وجه چپ مکعب F است. مکعب را ۹۰ درجه پادساعت‌گرد (از نمای بالا) می‌چرخانیم. وجه F به کدام سمت منتقل می‌شود؟",
+    "question_type": "cognitive",
+    "options": [
+      "جلو",
+      "عقب",
+      "راست",
+      "پایین"
+    ],
+    "scoring_key": {
+      "correct_answer": "عقب"
+    },
+    "image_url": "/static/images/iq/cube.svg"
+  },
+  {
+    "key": "spatial_04",
+    "position": 19,
+    "dimension": "spatial_rotation",
+    "text": "وجه پشت مکعب D و وجه راست آن E است. پس از چرخش ۹۰ درجه ساعت‌گرد از نمای بالا، وجه D در کدام سمت قرار می‌گیرد؟",
+    "question_type": "cognitive",
+    "options": [
+      "جلو",
+      "عقب",
+      "راست",
+      "چپ"
+    ],
+    "scoring_key": {
+      "correct_answer": "راست"
+    },
+    "image_url": "/static/images/iq/cube.svg"
+  },
+  {
+    "key": "spatial_05",
+    "position": 20,
+    "dimension": "spatial_rotation",
+    "text": "اگر مکعبی را ۱۸۰ درجه حول محور عمودی بچرخانیم، کدام جفت وجه جای یکدیگر را می‌گیرند؟",
+    "question_type": "cognitive",
+    "options": [
+      "بالا و پایین",
+      "جلو و پشت",
+      "چپ و بالا",
+      "راست و پایین"
+    ],
+    "scoring_key": {
+      "correct_answer": "جلو و پشت"
+    },
+    "image_url": "/static/images/iq/cube.svg"
+  }
+]

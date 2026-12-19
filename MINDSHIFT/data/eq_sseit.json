@@ -1,0 +1,332 @@
+[
+  {
+    "key": "eq_01",
+    "position": 1,
+    "dimension": "total",
+    "text": "می‌دانم چه زمانی مشکلات شخصی‌ام را با دیگران در میان بگذارم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_02",
+    "position": 2,
+    "dimension": "total",
+    "text": "وقتی با مانعی روبه‌رو می‌شوم، به یاد می‌آورم که پیش‌تر چگونه بر موانع مشابه غلبه کرده‌ام.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_03",
+    "position": 3,
+    "dimension": "total",
+    "text": "انتظار دارم در بیشتر کارهایی که تلاش می‌کنم موفق باشم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_04",
+    "position": 4,
+    "dimension": "total",
+    "text": "دیگران به‌راحتی مسائل و رازهایشان را با من در میان می‌گذارند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_05",
+    "position": 5,
+    "dimension": "total",
+    "text": "درک پیام‌های غیرکلامی دیگران برایم دشوار است.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": true
+  },
+  {
+    "key": "eq_06",
+    "position": 6,
+    "dimension": "total",
+    "text": "برخی رویدادهای مهم زندگی‌ام باعث شده‌اند دوباره درباره چیزهای مهم و غیرمهم فکر کنم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_07",
+    "position": 7,
+    "dimension": "total",
+    "text": "وقتی حال‌وهوایم تغییر می‌کند، امکان‌های تازه‌ای می‌بینم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_08",
+    "position": 8,
+    "dimension": "total",
+    "text": "احساسات یکی از چیزهایی هستند که به زندگی‌ام ارزش می‌دهند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_09",
+    "position": 9,
+    "dimension": "total",
+    "text": "هنگام تجربه احساساتم از آن‌ها آگاه هستم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_10",
+    "position": 10,
+    "dimension": "total",
+    "text": "انتظار دارم اتفاق‌های خوبی رخ دهند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_11",
+    "position": 11,
+    "dimension": "total",
+    "text": "دوست دارم احساساتم را با دیگران به اشتراک بگذارم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_12",
+    "position": 12,
+    "dimension": "total",
+    "text": "وقتی احساس مثبتی را تجربه می‌کنم، می‌دانم چگونه آن را حفظ کنم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_13",
+    "position": 13,
+    "dimension": "total",
+    "text": "موقعیت‌ها و برنامه‌هایی ترتیب می‌دهم که دیگران از آن‌ها لذت می‌برند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_14",
+    "position": 14,
+    "dimension": "total",
+    "text": "به دنبال فعالیت‌هایی می‌روم که مرا خوشحال می‌کنند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_15",
+    "position": 15,
+    "dimension": "total",
+    "text": "از پیام‌های غیرکلامی‌ای که به دیگران منتقل می‌کنم آگاه هستم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_16",
+    "position": 16,
+    "dimension": "total",
+    "text": "خودم را به‌گونه‌ای نشان می‌دهم که تأثیر خوبی بر دیگران بگذارم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_17",
+    "position": 17,
+    "dimension": "total",
+    "text": "وقتی حال‌وهوای مثبتی دارم، حل مسئله برایم آسان‌تر است.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_18",
+    "position": 18,
+    "dimension": "total",
+    "text": "با نگاه‌کردن به حالت چهره افراد، احساسات آن‌ها را تشخیص می‌دهم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_19",
+    "position": 19,
+    "dimension": "total",
+    "text": "می‌دانم چرا احساساتم تغییر می‌کنند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_20",
+    "position": 20,
+    "dimension": "total",
+    "text": "وقتی حال‌وهوای مثبتی دارم، می‌توانم ایده‌های تازه‌ای پیدا کنم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_21",
+    "position": 21,
+    "dimension": "total",
+    "text": "بر احساساتم کنترل دارم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_22",
+    "position": 22,
+    "dimension": "total",
+    "text": "هنگام تجربه احساساتم به‌راحتی آن‌ها را تشخیص می‌دهم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_23",
+    "position": 23,
+    "dimension": "total",
+    "text": "با تصور نتیجه‌ای خوب برای کارهایی که می‌پذیرم، به خودم انگیزه می‌دهم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_24",
+    "position": 24,
+    "dimension": "total",
+    "text": "وقتی دیگران کاری را خوب انجام می‌دهند، از آن‌ها تعریف می‌کنم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_25",
+    "position": 25,
+    "dimension": "total",
+    "text": "از پیام‌های غیرکلامی‌ای که دیگران منتقل می‌کنند آگاه هستم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_26",
+    "position": 26,
+    "dimension": "total",
+    "text": "وقتی کسی رویداد مهمی از زندگی‌اش را برایم تعریف می‌کند، تقریباً احساس می‌کنم خودم آن را تجربه کرده‌ام.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_27",
+    "position": 27,
+    "dimension": "total",
+    "text": "وقتی تغییری در احساساتم حس می‌کنم، معمولاً ایده‌های تازه‌ای به ذهنم می‌رسد.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_28",
+    "position": 28,
+    "dimension": "total",
+    "text": "وقتی با چالشی روبه‌رو می‌شوم، چون باور دارم شکست می‌خورم، تسلیم می‌شوم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": true
+  },
+  {
+    "key": "eq_29",
+    "position": 29,
+    "dimension": "total",
+    "text": "فقط با نگاه‌کردن به دیگران می‌فهمم چه احساسی دارند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_30",
+    "position": 30,
+    "dimension": "total",
+    "text": "به دیگران کمک می‌کنم وقتی ناراحت‌اند حال بهتری پیدا کنند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_31",
+    "position": 31,
+    "dimension": "total",
+    "text": "از خلق‌وخوی خوبم استفاده می‌کنم تا در برابر موانع به تلاش ادامه دهم.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_32",
+    "position": 32,
+    "dimension": "total",
+    "text": "از طریق لحن صدای افراد می‌توانم بفهمم چه احساسی دارند.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": false
+  },
+  {
+    "key": "eq_33",
+    "position": 33,
+    "dimension": "total",
+    "text": "درک اینکه چرا دیگران چنین احساساتی دارند برایم دشوار است.",
+    "question_type": "likert",
+    "min_score": 1,
+    "max_score": 5,
+    "reverse_scored": true
+  }
+]
